@@ -6,10 +6,27 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.7; }
-.top { background: var(--accent); color: #fff; padding: 22px 20px 18px; text-align: center; }
-.top h1 { margin: 0; font-size: 1.7rem; letter-spacing: .08em; }
-.top .sub { margin: 4px 0 0; opacity: .92; font-size: .95rem; }
-.top a { color: #fff; }
+/* 標題橫幅：背景圖（ChatGPT 繪製）左右是學生插畫，中間留藍色放標題 */
+.top { background: #1965a3; color: #fff; }
+.banner { max-width: 1400px; margin: 0 auto; aspect-ratio: 3 / 1; max-height: 440px; min-height: 210px;
+  background: url(img/header.jpg) center / cover no-repeat;
+  display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px 16px; }
+.banner-text { max-width: 44%; text-shadow: 0 2px 6px rgba(8, 40, 80, .55); }
+.top h1 { margin: 0; font-size: clamp(1.45rem, 2.9vw, 2.6rem); letter-spacing: .08em; line-height: 1.3; }
+.top .sub { margin: 6px 0 0; font-size: clamp(.82rem, 1.15vw, 1.05rem); opacity: .95; }
+.admin-link { display: inline-block; margin-top: 10px; padding: 3px 16px; border: 1px solid rgba(255, 255, 255, .7); border-radius: 999px;
+  background: rgba(255, 255, 255, .16); color: #fff; font-size: .88rem; text-decoration: none; text-shadow: none; }
+.admin-link:hover { background: rgba(255, 255, 255, .28); }
+/* 螢幕比圖寬時，圖的左右邊淡入藍色，不會出現硬邊 */
+@media (min-width: 1400px) {
+  .banner { -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent); }
+}
+/* 窄螢幕：只看得到圖的中段，字加一層半透明底比較清楚 */
+@media (max-width: 760px) {
+  .banner { aspect-ratio: auto; min-height: 190px; }
+  .banner-text { max-width: 92%; background: rgba(16, 76, 140, .62); border-radius: 14px; padding: 10px 16px; }
+}
 .wrap { max-width: 960px; margin: 0 auto; padding: 18px 16px 40px; }
 
 .filters { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px 16px;

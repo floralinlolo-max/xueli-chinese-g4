@@ -16,4 +16,6 @@
 
 - `index.html`、`app.js`、`style.css`：網站
 - `data/questions.json`：題目、答案、解析、主題與閱讀文章對照
-- `img/`：閱讀測驗的原試卷文章頁面
+- `img/`：閱讀測驗的原試卷文章頁面、標題橫幅圖 `header.jpg`
+
+標題橫幅圖由 ChatGPT 繪製（`img/header.jpg`）。
