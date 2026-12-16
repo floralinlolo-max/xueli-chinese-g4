@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四年級國語學力檢測題庫</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>四年級國語學力檢測題庫</h1>
+  <p class="sub">110～115 年縣市學生學力檢測・國語文四年級・共 180 題　<a href="#" id="adminLink" class="online-link" target="_blank" rel="noopener">線上測驗老師後台 →</a></p>
+</header>
+
+<main class="wrap">
+  <section class="filters" aria-label="篩選">
+    <label>施測年度
+      <select id="fYear"><option value="">全部年度</option></select>
+    </label>
+    <label>類別
+      <select id="fGroup">
+        <option value="">全部類別</option><option>語文知識</option><option>閱讀理解</option>
+      </select>
+    </label>
+    <label>主題
+      <select id="fTopic"></select>
+    </label>
+    <label class="wide">關鍵字
+      <input id="fText" type="search" placeholder="例如：成語、標點、螢火蟲">
+    </label>
+    <label class="chk"><input type="checkbox" id="fOnly"> 只看已勾選的題目</label>
+  </section>
+
+  <section class="bar">
+    <h2>題目 <span class="count">共 <b id="count">0</b> 題</span></h2>
+    <div class="btns">
+      <button id="selAll" type="button">勾選這些題目</button>
+      <button id="selClear" type="button" class="ghost">清除勾選</button>
+      <span class="rand">隨機勾選 <input id="randN" type="number" min="1" max="60" value="10"> 題 <button id="randBtn" type="button" class="ghost">抽題</button></span>
+    </div>
+    <div class="btns">
+      <button id="printBtn" type="button" class="primary">列印已勾選（<span id="selCount">0</span> 題）</button>
+      <label class="chk"><input type="checkbox" id="printAns"> 列印附答案</label>
+      <button id="onlineBtn" type="button" class="online-link">用勾選的題目建立線上測驗</button>
+    </div>
+  </section>
+
+  <section id="list" aria-live="polite"></section>
+  <button id="more" type="button" class="more" hidden></button>
+
+  <footer class="foot" id="foot"></footer>
+</main>
+
+<section id="printArea" aria-hidden="true"></section>
+
+<script src="app.js"></script>
+</body>
+</html>
