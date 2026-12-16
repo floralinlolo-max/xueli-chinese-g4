@@ -18,4 +18,4 @@
 - `data/questions.json`：題目、答案、解析、主題與閱讀文章對照
 - `img/`：閱讀測驗的原試卷文章頁面、標題橫幅圖 `header.jpg`
 
-標題橫幅圖由 ChatGPT 繪製（`img/header.jpg`）。
+標題橫幅圖由 ChatGPT 繪製（`img/header.jpg`）。`img/header-l.jpg`、`img/header-r.jpg` 是同一張圖的左右兩塊，給 Google 老師後台和學生作答頁的標題使用，請勿刪除。
